@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: #d2e0d5;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        header{
+            
+            background-color: #f7873c;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo{
+            color: white;
+            margin-left:12% ;
+            font-size: 28px;
+            color: #FFFFFF;
+            text-shadow: 0 0 6px rgba(255,255,255,0.8);
+        }
+        .yonler{
+            text-align: center;
+            padding: 30px 20% 30px 20px;
+        }
+        .yonler a{
+           
+            color: white;
+            text-decoration: none;
+            padding: 50px;
+            font-size: 18px;
+            font-weight: 800;
+        }
+        .yonler a:hover{
+            color: #FFFFFF;
+            text-shadow: 0 0 6px rgba(255,255,255,0.8);
+        }
+        .slogan{
+            color:#f7873c;
+            height: 10%;
+            margin: 25px;
+            display: flex;
+            background-color:white;
+            box-shadow: 0px 4px 10px #f7873c;
+            text-align: center ;
+
+        }
+        .slogan img{
+            height: 150px;
+            float: left;
+            padding-left: 60px;
+        }
+        .slogan h2{
+            padding:25px 0 ;
+            font-size: 72px;
+        }
+        .yazi {
+            max-width: 1200px;
+            margin: 40px auto 18px;
+            padding: 0 24px;
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            justify-content: space-between;
+        }
+
+        .yazi p { color: #2a2e45;font-size: 1.5rem; }
+        .yazi h1 { font-size: 1.8rem;color: #2a2e45; }
+        .card {
+            color: #2a2e45;
+            background-color: white;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0,0.3);
+            width: 320px;
+            height: 230px;
+            float: left;
+            margin: 43px 90px ;
+            padding: 60px;
+            border-radius: 10px;
+            overflow: hidden;        
+            transition: transform 0.3s ease;
+            border: #2a2e45 solid 2px;
+            font-size: 24px;
+        }
+
+        .card:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08);
+            border: #f7873c solid 2px;
+            
+        }
+        .buy-button {
+            background-color: #5c08e4;
+            color: white;
+            border: none;
+            margin: 10% 20%;
+            padding: 20px 30px;
+            border-radius: 5px;
+            font-size: 18px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: background-color 0.3s ease;
+        }
+        .bilgi{
+            background-color: #ffe4d2;
+            color: #f7873c;
+            padding: 1%;
+            border: #f7873c 2px solid;
+            border-radius: 5px;
+            
+        }
+        .buy-button:hover {
+            background-color: #080352;
+        }
+        a{
+            text-decoration: none;
+        }
+        .footer{
+            margin-top: 50px;
+            background-color: #f7873c;
+            display: flex;
+            align-items: center;
+            width: 100%;
+            height: 150px;
+            text-align: center;
+            color: white;
+        }
+        .footer h1{
+            padding: 0px 35% 0px 35%;
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>Paw Store</h2>
+        </div>
+        <div class="yonler">
+            <a href="Anasayfa.html">AnaSayfa</a>
+            <a href="Hakkımızda.html">Hakkımızda</a>
+            <a href="İletisim.html">İletişim</a>
+        </div>
+    </header>
+    <section>
+        <div class="slogan">
+            <img src="Yeni klasör (4)/360_F_625571921_tUlFUGv94qKWk7UNhoVNwQ9B9Aq0TLuv - Kopya (2) - Kopya.jpg">
+            <h2>Kontrollü Teslimat Hizmeti</h2>
+        </div>
+    </section>
+     <div class="yazi">
+        <h1>Güvenli Teslimat</h1>
+        <p class="lead">Yeni dostunuz ve ürünler için sorunsuz teslimat, konum takibi ve yerinde sağlık kontrolü.</p>
+    </div>
+        <div class="grid">
+            <div class="card">
+                <span class="bilgi">Paket</span>
+                <h3>İlk Gün Seti</h3>
+                <p>Taşıma çantası, premium mama, su/mama kabı ve oyuncak.</p>
+                <button class="buy-button">Teslimat Planla</button>
+            </div>
+            <div class="card">
+                <span class="bilgi">Takip</span>
+                <h3>Canlı Konum</h3>
+                <p>Kurye konum takibi, tahmini teslim süresi ve teslimat SMS bildirimleri.</p>
+                <button class="buy-button">Teslimat Planla</button>
+            </div>
+            <div class="card">
+                <span class="bilgi">Kontrol</span>
+                <h3>Yerinde Sağlık</h3>
+                <p>Teslimatta veteriner kontrolü, kısa eğitim rehberi ve 7 gün danışmanlık hattı.</p>
+                <button class="buy-button">Teslimat Planla</button>
+            </div>
+        </div>
+    <footer>
+        <div class="footer">
+            <h1>&copy; 2025 Paw Store.Tüm Hakları Saklıdır.</h1>
+        </div>
+    </footer>
+</body>
+</html>

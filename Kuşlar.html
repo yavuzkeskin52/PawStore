@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        body{
+            background-color: #d2e0d5;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        header{
+            
+            background-color: #00A2E8;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo{
+            color: white;
+            margin-left:12% ;
+            font-size: 28px;
+            color: #FFFFFF;
+            text-shadow: 0 0 6px rgba(255,255,255,0.8);
+        }
+        .yonler{
+            text-align: center;
+            padding: 30px 20% 30px 20px;
+        }
+        .yonler a{
+           
+            color: white;
+            text-decoration: none;
+            padding: 50px;
+            font-size: 18px;
+            font-weight: 800;
+        }
+         .yonler a:hover{
+            color: #FFFFFF;
+            text-shadow: 0 0 6px rgba(255,255,255,0.8);
+         }
+        .slogan{
+            color:rgb(255, 127, 39);
+            height: 10%;
+            margin: 25px;
+            display: flex;
+            background-color:white;
+            box-shadow: 0px 4px 10px rgba(255, 127, 39,1);
+            text-align: center ;
+
+        }
+        .slogan img{
+            height: 150px;
+            float: left;
+            padding-left: 60px;
+        }
+        .slogan h2{
+            padding:25px 0 ;
+            font-size: 72px;
+        }
+        .kartlar{
+            margin: 50px;
+        }
+        .kart{
+            background-color: white;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0,0.3);
+            width: 300px;
+            height: 300px;
+            float: left;
+            margin: 20px 40px 20px 100px ;
+            padding: 70px;
+            border-radius: 10px;
+            overflow: hidden;        
+            transition: transform 0.3s ease;
+        }
+         .kart:hover {
+            transform: translateY(-14px);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08);
+        }
+        
+        .kart:hover img {
+            transform: scale(1.1);
+        }
+        .kart img{
+            height: 250px;
+            padding: 20px 40px 20px 40px;
+            transition: transform 0.3s ease; 
+        }
+        .kart h3{
+            color:rgb(255, 127, 39);
+            text-align: center;
+        }
+        a{
+            text-decoration: none;
+        }
+        .diger img{
+            width: 300px;
+            padding: 10px ;
+        }
+        
+       .footer{
+            background-color: #5b7bff;
+            width: 100%;
+            height: 163px;
+            float: left;
+            color: white;
+            align-items: center;
+            text-align: center;
+        }
+        .footer h1{
+            padding: 20px 35%;
+        }
+       
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>Paw Store</h2>
+        </div>
+        <div class="yonler">
+            <a href="Anasayfa.html">AnaSayfa</a>
+            <a href="Hakkımızda.html">Hakkımızda</a>
+            <a href="İletisim.html">İletişim</a>
+        </div>
+    </header>
+    <section>
+        <div class="slogan">
+            <img src="Yeni klasör (4)/common-pet-parakeet - Kopya (2).jpg">
+            <h2>Mutlu Kuşlar İçin En Doğru Adres!</h2>
+        </div>
+    </section>
+    <section>
+        <div class="kartlar">
+            <a href="KusYemiGarden.html"><div class="kart">
+                <img src="Yeni klasör (4)/garden-mix-platin-balli-muhabbet-kusu-yemi-1000gr-muhabbet-yemleri-garden-mix-19471-83-B.jpg">
+                <h3>Garden mix platin ballı muhabbet kuşu yemi 1000gr</h3>
+            </div></a>
+            <a href="KusYemiGoldWings.html"><div class="kart">
+                <img src="Yeni klasör (4)/gold-wings-premium-muhabbet-kusu-yemi-1-kg-32531057-sw700sh700.webp">
+                <h3>Gold wings premium muhabbet kuşu yemi 1kg</h3>
+            </div></a>
+            <a href="KusYemiJungle.html"><div class="kart">
+                <div>
+                    <img  src="Yeni klasör (4)/jungle-natural-proteinli-yumurtali-kus-mamasi-100-gr-muhabbet-yemleri-jungle-42243-11-B - Kopya.jpg">
+                    <h3>Jungle natural proteinli yumurtalı kuş mamasi 100gr</h3>
+                </div></a>
+            </div>
+            <a href="KusSuluk.html"><div class="kart">
+                <div>
+                    <img src="Yeni klasör (4)/2gr-bebedero-ferrara-200cc.webp">
+                    <h3>Kuş Kafesi Uyumlu Suluk </h3>
+                </div></a>
+            </div>
+            <a href="KusOyuncak.html"><div class="kart">
+                <div class="diger">
+                    <img class="kus" src="Yeni klasör (4)/10988710199346.jpg">
+                    <h3>Kuş Kafesi İçi Oyuncak Seti</h3>
+                </div></a>
+            </div>
+            <a href="KusKafesi.html"><div class="kart">
+                <div class="diger">
+                    <img class="kus" src="Yeni klasör (4)/adsiz-tasarim_01.04.2021_fe022bd.jpg">
+                    <h3>Kuş Kafesi Boy: 35 cm, Yükseklik: 46 cm Çift yemlik, çift kapılı, çekmeceli</h3>
+                </div></a>
+            </div>
+            
+        </div>
+    </section>
+    <footer>
+        <div class="footer">
+            <h1>&copy; 2025 Paw Store.Tüm Hakları Saklıdır.</h1>
+            <p > İletişim :destek@PawStore.com</p>
+        </div>
+    </footer>
+</body>
+</html>

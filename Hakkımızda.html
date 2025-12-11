@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>PetShop</title>
+    <style>
+        *{
+            margin: 0;
+            padding: 0;
+        }
+        
+
+        body{
+            background-color: #8e99ec;
+            font-family: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, 'Open Sans', 'Helvetica Neue', sans-serif;
+        }
+        header{
+            
+            background-color: #4751a3;
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+        }
+        .logo{
+            color: white;
+            margin-left:12% ;
+            font-size: 28px;
+            color: #FFFFFF;
+            text-shadow: 0 0 6px rgba(255,255,255,0.8);
+        }
+        
+
+        .yonler{
+            text-align: center;
+            padding: 30px 20% 30px 20px;
+        }
+        .yonler a{
+           
+            color: white;
+            text-decoration: none;
+            padding: 50px;
+            font-size: 18px;
+            font-weight: 800;
+        }
+         .yonler a:hover{
+            color: #FFFFFF;
+            text-shadow: 0 0 6px rgba(255,255,255,0.8);
+        }
+        
+        
+        .üst-kısım p { color: #2a2e45; padding: 9%;}
+        
+       
+        .arka{
+            background-color: white;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0,0.3);
+            width: 60%;
+            height: 400px;
+            text-align: center;
+            font-size: 24px;
+            margin:3% 16% ;
+            padding: 50px;
+            border-radius: 100px;
+            overflow: hidden;        
+            transition: transform 0.3s ease;
+            color: #313975;
+        }
+         .arka:hover {
+            transform: translateY(-14px);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08);
+        }
+        
+        .kartlar{
+            margin: 100px;
+        }
+        .kart{
+            background-color: white;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0,0.3);
+            width: 19%;
+            height: 450px;
+            float: left;
+            margin: 4% ;
+            padding: 30px;
+            border-radius: 10px;
+            overflow: hidden;        
+            transition: transform 0.3s ease;
+        }
+        .card:hover{
+            transform: translateY(-14px);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08);
+        }
+         .kart:hover {
+            transform: translateY(-14px);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08);
+        }
+        
+        .kart h3{
+            color:#ff7f27;
+            text-align: center;
+        }
+        
+        a{
+            text-decoration: none;
+        }
+        .icon {
+            width: 42px;
+            height: 42px;
+            border-radius: 12px;
+            display: grid;
+            place-items: center;
+            margin-bottom: 5px;
+            font-size: 1.5rem;
+        }
+        .icon.orange { background-color:#ff7f27; }
+        .icon.green { background-color: #2ad38b; }
+        .icon.blue{background-color:#4751a3 ; }
+        .footer{
+            background-color: #4751a3;
+          width: 100%;
+            height: 163px;
+            float: left;
+            color: white;
+            align-items: center;
+            text-align: center;
+        }
+        .footer h1{
+            padding: 20px 35%;
+        }
+        .p{
+            margin: 10px;
+            padding: 10px;
+            background-color: #f9f9f9;
+            border-radius: 8px;
+            font-size: 18px;
+            line-height: 1.6;
+            color: #333;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+        }
+        .orta {
+            min-width: 1200px;
+            margin: 40px  20%;
+            padding: 0 24px;
+            display: flex;
+            align-items: baseline;
+            justify-content: space-between;
+        }
+
+        .orta p { color: #2a2e45;font-size: 1.8rem }
+        .orta h2 { font-size: 2.8rem;color: #2a2e45; }
+        
+        .card{
+            background-color: white;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0,0.3);
+            width: 70%;
+            height: 400px;
+            text-align: center;
+            font-size: 24px;
+            margin:3% 11% ;
+            padding: 50px;
+            border-radius: 100px;
+            overflow: hidden;        
+            transition: transform 0.3s ease;
+            color: #313975;
+        
+        }
+        
+        .sayi{
+            color: #2339b4;
+            font-size: 2.8rem;
+            font-weight: 800;
+            padding:20px 100px;
+        }
+        .yazi{
+            color: #2a2e45;
+            font-size: 1.3rem;
+            font-weight: 800;
+            padding:0px 100px;
+        }
+        .hiza{
+           display: flex;
+        }
+        .section-head {
+            max-width: 1200px;
+            margin: 40px auto 18px;
+            padding: 0 24px;
+            display: flex;
+            align-items: baseline;
+            gap: 12px;
+            justify-content: space-between;
+        }
+
+        .section-head p { color: #2a2e45; }
+        .section-head h2 { font-size: 1.8rem;color: #2a2e45; }
+        
+        .hizmet {
+            max-width: 1700px;
+            margin: 20px auto 16px;
+            padding: 0 20px;
+            display: flex;
+        }
+        .kartt{
+            background-color: white;
+            box-shadow: 0px 4px 10px rgba(0, 0, 0,0.3);
+            width: 19%;
+            height: 145px;
+            float: left;
+            margin: 4% ;
+            padding: 30px;
+            border-radius: 10px;
+            overflow: hidden;        
+            transition: transform 0.3s ease;
+        }
+        .kartt:hover {
+            transform: translateY(-14px);
+            box-shadow: 0 18px 42px rgba(0, 0, 0, 0.08);
+        }
+    </style>
+</head>
+<body>
+    <header>
+        <div class="logo">
+            <h2>Paw Store</h2>
+        </div>
+        <div class="yonler">
+            <a href="Anasayfa.html">AnaSayfa</a>
+            <a href="Hakkımızda.html">Hakkımızda</a>
+            <a href="İletisim.html">İletişim</a>
+        </div>
+    </header>
+    <section>
+        <div class="arka">
+            <h2>Paw Store</h2>
+            <div class="üst-kısım">
+            
+                <p>Paw Store, 2021 yılında hayvan dostlarımızın sağlığı ve mutluluğunu ön planda tutmak için kuruldu.
+                Kedi, köpek ve kuşlar başta olmak üzere tüm dostlarımız için orijinal, güvenli ve kaliteli ürünleri uygun fiyatlarla sunuyoruz.
+                Çünkü bizim için onlar, ailenin bir parçası 🐾</p>
+            </div>
+        </div>
+    </section>    
+    <section>
+        <div class="kartlar">
+            <div class="kart">
+                <div class="icon orange">🏠</div>
+                <h3>Hikayemiz</h3>
+                <div class="p"><p>Paw Store, hayvan sevgisini merkeze alan bir fikirle 2021 yılında doğdu.
+                    Amacımız; kedi, köpek ve kuşlar başta olmak üzere tüm hayvan dostlarımız için güvenli, kaliteli ve ulaşılabilir ürünler sunmak.
+                    Her ürünü özenle seçiyor, yalnızca orijinal ve güvenilir markalarla çalışıyoruz.
+                    Uygun fiyat ile premium kaliteyi bir araya getirerek hayvanseverlerin güvenle alışveriş yapabileceği bir adres olmayı hedefliyoruz.</p></div>
+            </div>
+            <div class="kart">
+                <div class="icon green">🤍</div>
+                <h3>Misyonumuz</h3>
+                <div class="p"><p>Hayvan dostlarımızın sağlığını, güvenliğini ve mutluluğunu her zaman ön planda tutarak; kedi, köpek ve kuşlar başta olmak üzere tüm hayvanlar için orijinal, kaliteli ve güvenilir ürünleri uygun fiyatlarla sunmak.
+                    Hayvanseverlerin güvenle tercih edebileceği, sorumlu ve duyarlı bir online petshop olmak.</p></div>
+            </div>
+           
+            <div class="kart">
+                    <div class="icon blue">⭐</div>
+                <h3>Değerlerimiz</h3>
+                <div class="p"><p>Paw Store’da hayvan sağlığı ve mutluluğu tüm kararlarımızın merkezindedir.
+Tüm ürünlerimizde kalite, güven ve orijinallikten ödün vermeden hizmet sunarız.
+Uygun fiyat politikamızla premium kaliteyi herkes için ulaşılabilir kılmayı hedefler, hayvanseverlerle şeffaf ve güvene dayalı bir ilişki kurarız.</p></div>
+            </div>
+        </div>
+    </section>
+    <section>
+         <div class="orta">
+            <h2>Neden Paw Store</h2>
+            <p>Bizi tercih edenlerin sayısı her geçen gün artıyor.</p>
+        </div>
+        <div class="card">
+            <h4 style="font-size: 1.8rem ;margin: 50px;">Başarılarımız</h4>
+            <p style="font-size: 1.4rem;color: #2a2e45;">7/24 destek hattımız, uzman veteriner kadromuz, güvenli teslimat ağımız ve sevgi dolu ekibimizle, evcil dostlarınız için en iyi hizmeti sunmaya devam ediyoruz. Her geçen gün daha fazla mutlu pati ailesine katılıyoruz.</p>
+            <div class="hiza">
+                <div class="ca">
+                    <div class="sayi">500+</div>
+                    <div class="yazi">Mutlu Müşteri</div>
+                </div>
+                <div class="ca">
+                    <div class="sayi">1000+</div>
+                    <div class="yazi">Sağlıklı Dost</div>
+                </div>
+                <div class="ca">
+                    <div class="sayi">4+</div>
+                    <div class="yazi">Yıllık Deneyim</div>
+                </div>
+                <div class="ca">
+                    <div class="sayi">7/24</div>
+                    <div class="yazi">Destek Hattı</div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section>
+        <div class="section-head">
+            <h2>Petshop hizmetlerimiz</h2>
+            <p>Bakım, beslenme ve oyun zamanı için seçilmiş hizmetler.</p>
+        </div>
+        <div class="hizmet">
+            <div class="kartt">
+               <div class="icon orange">★</div>
+                <h3>Kuaför & Spa</h3>
+                <p>Tıraş, banyo, tırnak bakımı ve kürk sağlığı için uzman ekibimizle rahatlatıcı seanslar.</p>
+            </div>
+            <div class="kartt">
+                <div class="icon green">❤</div>
+                <h3>Veteriner Kontrol</h3>
+                <p>Periyodik sağlık taraması, aşılama ve acil durum desteğiyle güvenli takip.</p>
+            </div>
+            <div class="kartt">
+                <div class="icon blue">↺</div> 
+                <h3>Premium Mama</h3>
+                <p>Hipoalerjenik, tahılsız ve yaş mama seçenekleri; aynı gün kuryeyle kapınızda.</p>
+            </div>
+            <div class="kartt">
+                <div class="icon orange">☂</div>
+                <h3>Güvenli Teslimat</h3>
+                <p>Yeni dostunuz için taşıma kutusu, ilk gün seti ve adaptasyon rehberi hediye.</p>
+            </div>
+        </div>
+    </section>
+    <footer>
+        <div class="footer">
+            <h1>&copy; 2025 Paw Store.Tüm Hakları Saklıdır.</h1>
+        </div>
+    </footer>
+</body>
+</html>
